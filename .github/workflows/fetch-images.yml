@@ -1,0 +1,31 @@
+name: Récupérer les photos
+on:
+  push:
+    paths: [".github/images.txt", ".github/workflows/fetch-images.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger et optimiser
+        run: |
+          mkdir -p assets/img
+          while read -r name url; do
+            [ -z "$name" ] && continue
+            curl -fsSL "$url" -o "/tmp/$name.src" || { echo "échec $name"; continue; }
+            case "$name" in
+              *.png) convert "/tmp/$name.src" -resize '1400x1400>' -strip "assets/img/$name" ;;
+              *) convert "/tmp/$name.src" -resize '1800x1800>' -strip -quality 80 -interlace Plane "assets/img/$name" ;;
+            esac
+            ls -la "assets/img/$name"
+          done < .github/images.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/img
+          git diff --cached --quiet || git commit -m "Ajout des photos du site"
+          git push
