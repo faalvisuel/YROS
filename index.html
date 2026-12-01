@@ -4,374 +4,231 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YROS · Logiciel de paie 100 % digital pour l'Afrique francophone</title>
-<meta name="description" content="Conçue par des experts, la solution idéale pour des paies fiables et instantanées ! Bulletins en un clic, déclarations sociales et fiscales, suivi en temps réel.">
-<meta name="theme-color" content="#004C5F">
+<meta name="description" content="Conçue par des experts, la solution idéale pour des paies fiables et instantanées. Bulletins en un clic, déclarations sociales et fiscales, suivi en temps réel.">
+<meta name="theme-color" content="#04232B">
 <link rel="icon" href="https://yros.io/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-page="home">
 <div id="site-header"></div>
 
 <main>
-<!-- ================= HERO ================= -->
-<section class="hero2">
-  <div class="wrap hero2-grid">
-    <div class="hero2-copy">
-      <span class="hero2-pill"><i></i>Logiciel de paie 100 % digital · <span data-country-name>Sénégal</span></span>
-      <h1>Gérez votre paie <em>en toute sérénité.</em></h1>
-      <p class="lead">Fini les calculs manuels : génération de bulletins en un clic, mises à jour légales automatiques et suivi en temps réel.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="demo.html">Demander une démo <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
-        <a class="btn btn-outline-light btn-lg" href="https://yros.io/simulateur" target="_blank" rel="noopener">Testez le simulateur</a>
-      </div>
-      <div class="hero2-tags"><span>Bulletins en 1 clic</span><span>Déclarations auto</span><span>Suivi en temps réel</span></div>
-    </div>
-    <div class="hero2-stage" aria-hidden="true">
-      <svg class="blob" viewBox="0 0 600 640" preserveAspectRatio="none"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EA580C"/><stop offset=".55" stop-color="#F97316"/><stop offset="1" stop-color="#EAB308"/></linearGradient></defs><path fill="url(#bg1)" d="M120 40c90-60 240-40 330 30 110 85 170 220 130 360-35 125-150 210-290 210C150 640 30 560 8 420-12 290 30 100 120 40z"/></svg>
-      <svg class="squiggle" viewBox="0 0 300 300"><path d="M20 240c60-40 30-120 100-140s90 80 150 40" fill="none" stroke="#FCD34D" stroke-width="18" stroke-linecap="round"/></svg>
-      <img class="cutout" src="assets/img/detoure-homme.png" alt="">
-      <div class="fcard fc-net"><small>Net à payer · Novembre</small><b>590 850 F</b><span class="mini-bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:85%"></i><i class="on" style="height:100%"></i></span></div>
-      <div class="fcard fc-ok"><span class="okdot">✓</span><div><small>Déclaration IPRES</small><b>Envoyée</b></div></div>
-      <div class="fcard fc-clients"><div class="avatars"><span style="background:#004C5F">AC</span><span style="background:#EA580C">FD</span><span style="background:#EAB308">MS</span></div><div><b>+<span data-count="200">200</span></b><small>clients</small></div></div>
-    </div>
-  </div>
+<!-- Hero -->
+<section class="hero on-dark">
   <div class="wrap">
-    <div class="hero2-strip">
-      <div><b>1 clic</b><span>pour générer tous vos bulletins</span></div>
-      <div><b>3 étapes</b><span>pour clôturer votre paie</span></div>
-      <div><b>100 %</b><span>conforme à la législation</span></div>
-      <div><b>2 pays</b><span>Sénégal et Côte d'Ivoire</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="bento-sec">
-  <div class="wrap">
-<div class="bento">
-      <!-- Carte bulletin -->
-      <article class="card reveal">
-        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>Bulletins de paie générés en un clic</h3>
-        <div class="payslip" aria-label="Exemple de bulletin de paie">
-          <div class="payslip-head"><b>Bulletin · Novembre</b><span>Exemple</span></div>
-          <div class="ps-line"><span>Salaire de base</span><span>650 000 F</span></div>
-          <div class="ps-line"><span>Prime de transport</span><span>26 000 F</span></div>
-          <div class="ps-line"><span>Cotisations IPRES</span><span class="neg">− 36 400 F</span></div>
-          <div class="ps-line"><span>Impôt sur le revenu</span><span class="neg">− 48 750 F</span></div>
-          <div class="ps-net"><span>Net à payer</span><b>590 850 F</b></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1>Gérez votre paie <span>en toute sérénité.</span></h1>
+        <p class="lede">Fini les calculs manuels : bulletins générés en un clic, mises à jour légales automatiques et suivi en temps réel, pour le <span data-country-name>Sénégal</span> et la Côte d'Ivoire.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="demo.html">Demander une démo <i data-i="arrow"></i></a>
+          <a class="btn btn-line" href="https://yros.io/simulateur" target="_blank" rel="noopener">Testez le simulateur</a>
         </div>
-        <div class="chips"><span>Export PDF</span><span>Export Excel</span><span>Archivage sécurisé</span><span>Personnalisation</span></div>
-      </article>
-
-      <!-- Carte photo orange -->
-      <article class="card card-orange photo-card reveal">
-        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>Toujours conforme</h3>
-        <p>Déclarations sociales et fiscales préparées automatiquement, selon la loi de votre pays.</p>
-        <div class="photo-wrap">
-                    <img data-photo src="assets/img/photo-femme-visio.jpg" alt="Responsable paie souriante devant son ordinateur" loading="lazy">
-          <div class="float-chip"><small>Déclaration IPRES</small><b>Envoyée ✓</b></div>
-        </div>
-      </article>
-
-      <!-- Carte tableau de bord -->
-      <article class="card reveal">
-        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>Clôture de paie en 3 étapes</h3>
-        <div class="dash">
-          <div class="dash-steps">
-            <div class="step done"><i>✓</i>Préparation<small>Terminé</small></div>
-            <div class="step done"><i>✓</i>Validation<small>Terminé</small></div>
-            <div class="step now"><i>3</i>Déclaration<small>En cours</small></div>
+        <div class="trust">
+          <div class="faces" aria-hidden="true">
+            <img src="assets/img/detoure-femme.png" alt="" style="object-position:50% 8%;background:#EAB308">
+            <img src="assets/img/photo-homme-telephone.jpg" alt="">
+            <img src="assets/img/photo-rh-femme.jpg" alt="">
           </div>
-          <div class="kpis">
-            <div class="kpi"><small>Coût salarial global</small><b>48,2 M F</b></div>
-            <div class="kpi alt"><small>Collaborateurs</small><b>124</b></div>
-          </div>
-          <div class="bars" aria-hidden="true"><span style="height:40%"></span><span style="height:55%"></span><span style="height:48%"></span><span style="height:70%"></span><span style="height:62%"></span><span class="on" style="height:92%"></span><span style="height:58%"></span></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- big marquee -->
-<section class="bigband" aria-hidden="true"><div class="bigband-track"><span>Votre paie à jour</span><i>✦</i><span>Votre entreprise en règle</span><i>✦</i><span>La paie, c'est notre affaire</span><i>✦</i><span>Votre paie à jour</span><i>✦</i><span>Votre entreprise en règle</span><i>✦</i><span>La paie, c'est notre affaire</span><i>✦</i></div></section>
-
-<!-- ================= LOGOS ================= -->
-<section class="logos" aria-label="Ils nous font confiance">
-  <div class="wrap">
-    <p>Ils nous font confiance</p>
-    <div class="marquee"><div class="marquee-track">
-      <img src="assets/img/client-bic.png" alt="Bic"><img src="assets/img/client-yango.png" alt="Yango"><img src="assets/img/client-aldelia.png" alt="Aldelia"><span class="wordmark">EXCO</span><img src="assets/img/client-yassir.png" alt="Yassir">
-      <img src="assets/img/client-bic.png" alt="" aria-hidden="true"><img src="assets/img/client-yango.png" alt="" aria-hidden="true"><img src="assets/img/client-aldelia.png" alt="" aria-hidden="true"><span class="wordmark" aria-hidden="true">EXCO</span><img src="assets/img/client-yassir.png" alt="" aria-hidden="true">
-    </div></div>
-  </div>
-</section>
-
-<!-- ================= SIMPLIFIEZ ================= -->
-<section class="sec featlight">
-  <div class="wrap">
-    <div class="split">
-      <div class="visual-panel reveal">
-        <div class="photo"><img data-photo src="assets/img/photo-femme-laptop.jpg" alt="" loading="lazy"></div>
-        <div class="phone">
-          <div class="phone-screen">
-            <div class="notch"></div>
-            <div class="ph-hello"><div><small>Bonjour,</small><b>Aïssatou 👋</b></div><span class="av"></span></div>
-            <div class="ph-total"><small>Masse salariale · Novembre</small><b>48 215 400 F</b>
-              <div class="bars" aria-hidden="true"><span style="height:45%"></span><span style="height:60%"></span><span style="height:52%"></span><span style="height:75%"></span><span class="on" style="height:95%"></span><span style="height:66%"></span></div>
-            </div>
-            <div class="ph-list">
-              <div class="ph-item"><span class="dot">124</span><div><b>Bulletins générés</b>Aujourd'hui, 09:00</div><em>✓</em></div>
-              <div class="ph-item"><span class="dot">CSS</span><div><b>Caisse de sécurité sociale</b>Déclaration prête</div><em>✓</em></div>
-              <div class="ph-item"><span class="dot">IR</span><div><b>Impôts</b>Montant calculé</div><em>✓</em></div>
-            </div>
-          </div>
+          <p><b>+200 entreprises</b> nous font confiance au Sénégal et en Côte d'Ivoire</p>
         </div>
       </div>
-      <div>
-        <span class="eyebrow">Pour les PME, cabinets comptables et DRH</span>
-        <h2 class="h2 reveal">Simplifiez votre paie, <span class="hl">restez conforme</span> et gagnez du temps</h2>
-        <p class="muted" style="color:var(--muted);margin-top:16px;font-size:17px">Que vous soyez une PME, un cabinet comptable ou un DRH, notre plateforme s'adapte parfaitement à vos besoins spécifiques.</p>
-        <div class="feature-list">
-          <div class="feature reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg></span><div><h3>Calcul automatique des salaires, primes et congés</h3><p>Automatisez vos processus de paie avec une précision parfaite et gagnez un temps précieux.</p></div></div>
-          <div class="feature reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Déclarations sociales et impôts</h3><p>Restez toujours en conformité avec les obligations légales grâce aux mises à jour automatiques.</p></div></div>
-          <div class="feature reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><h3>Mouvements et activités de vos employés</h3><p>Suivez et gérez facilement les mouvements de personnel avec une interface intuitive.</p></div></div>
+      <div class="stage" aria-hidden="true">
+        <div class="shape"></div>
+        <img class="cutout" src="assets/img/detoure-homme.png" alt="">
+        <div class="payslip-card payslip">
+          <header><b>Bulletin · Novembre</b><span>Awa Diallo</span></header>
+          <div class="ps-line"><span>Salaire de base</span><span class="num">650 000 F</span></div>
+          <div class="ps-line"><span>Prime de transport</span><span class="num">26 000 F</span></div>
+          <div class="ps-line"><span>Cotisations IPRES</span><span class="neg num">− 36 400 F</span></div>
+          <div class="ps-line"><span>Impôt sur le revenu</span><span class="neg num">− 48 750 F</span></div>
+          <div class="ps-net"><span>Net à payer</span><b class="num">590 850 F</b></div>
         </div>
+        <div class="status-chip"><span class="dot"><i data-i="check"></i></span>Déclaration IPRES envoyée</div>
       </div>
     </div>
-
-    <div class="stats">
-      <div class="stat reveal"><b>+<span data-count="200">200</span></b><small>Clients nous font confiance</small></div>
-      <div class="stat reveal"><b>1 clic</b><small>Pour générer tous vos bulletins</small></div>
-      <div class="stat reveal"><b>3 <span>étapes</span></b><small>Pour clôturer votre paie</small></div>
-      <div class="stat reveal"><b>2 <span>pays</span></b><small>Sénégal et Côte d'Ivoire, Niger et Cameroun bientôt</small></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FONCTIONNALITÉS ================= -->
-<section class="sec" id="fonctionnalites">
-  <div class="wrap center">
-    <span class="eyebrow">Fonctionnalités avancées</span>
-    <h2 class="h2 reveal">Toutes vos fonctionnalités paie</h2>
-    <p class="sec-sub">Une plateforme complète pour gérer tous les aspects de votre paie avec simplicité, efficacité et une technologie de pointe.</p>
-  </div>
-  <div class="wrap" data-tabs>
-    <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="tp-1">Bulletin de salaire</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tp-2">Éléments de rémunération</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tp-3">Gestion des collaborateurs</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tp-4">Présence et suivi</button>
-    </div>
-    <div class="tab-panels">
-      <div class="tab-panel active" id="tp-1" role="tabpanel">
-        <div class="tp-copy">
-          <h3>Bulletin de salaire</h3>
-          <p>Générez et consultez tous vos bulletins de salaire en quelques clics avec une interface moderne et intuitive.</p>
-          <ul class="checks"><li>Génération automatique</li><li>Archivage sécurisé</li><li>Export PDF / Excel</li><li>Personnalisation avancée</li></ul>
-          <div class="spacer"></div>
-          <a class="btn btn-dark" href="demo.html">Voir en démo</a>
-        </div>
-        <div class="tp-visual">
-          <div class="mock">
-            <div class="mock-head"><b>Bulletins · Novembre</b><span class="badge">124 générés</span></div>
-            <table class="table"><tbody>
-              <tr><td><span class="who"><i>AD</i>Awa Diallo</span></td><td>Comptable</td><td>540 200 F</td></tr>
-              <tr><td><span class="who"><i style="background:#EA580C">MN</i>Moussa Ndiaye</span></td><td>Commercial</td><td>412 750 F</td></tr>
-              <tr><td><span class="who"><i style="background:#EAB308">FS</i>Fatou Sarr</span></td><td>RH</td><td>628 900 F</td></tr>
-              <tr><td><span class="who"><i style="background:#0E7490">IK</i>Ibrahima Kane</span></td><td>Logistique</td><td>356 300 F</td></tr>
-            </tbody></table>
-          </div>
-          <div class="mock" style="display:flex;justify-content:space-between;align-items:center"><span><b style="font-family:var(--font-title);color:var(--petrol)">Export groupé</b><br><small style="color:var(--muted)">PDF · Excel</small></span><span class="badge o">Prêt</span></div>
-        </div>
-      </div>
-      <div class="tab-panel" id="tp-2" role="tabpanel">
-        <div class="tp-copy">
-          <h3>Éléments de rémunération</h3>
-          <p>Salaires, primes, sursalaires, heures supplémentaires et congés sont calculés automatiquement selon les conventions collectives.</p>
-          <ul class="checks"><li>Conventions collectives</li><li>Primes et indemnités</li><li>Sursalaires</li><li>Congés payés</li></ul>
-          <div class="spacer"></div>
-          <a class="btn btn-dark" href="https://yros.io/simulateur" target="_blank" rel="noopener">Essayer le simulateur</a>
-        </div>
-        <div class="tp-visual">
-          <div class="mock">
-            <div class="mock-head"><b>Rubriques de paie</b><span class="badge">Mise à jour légale</span></div>
-            <table class="table"><tbody>
-              <tr><td>Salaire de base</td><td>Catégorie 5</td><td>650 000 F</td></tr>
-              <tr><td>Sursalaire</td><td>Mensuel</td><td>50 000 F</td></tr>
-              <tr><td>Heures supplémentaires</td><td>8 h</td><td>31 250 F</td></tr>
-              <tr><td>Prime de transport</td><td>Fixe</td><td>26 000 F</td></tr>
-              <tr><td>Indemnité de congés</td><td>2,5 j</td><td>Auto</td></tr>
-            </tbody></table>
-          </div>
-        </div>
-      </div>
-      <div class="tab-panel" id="tp-3" role="tabpanel">
-        <div class="tp-copy">
-          <h3>Gestion des collaborateurs</h3>
-          <p>Centralisez les fiches salariés et suivez les entrées, sorties et changements de poste dans une interface intuitive.</p>
-          <ul class="checks"><li>Fiches salariés</li><li>Entrées et sorties</li><li>Changements de poste</li><li>Historique complet</li></ul>
-          <div class="spacer"></div>
-          <a class="btn btn-dark" href="demo.html">Voir en démo</a>
-        </div>
-        <div class="tp-visual">
-          <div class="mock">
-            <div class="mock-head"><b>Mouvements du mois</b><span class="badge o">3 nouveaux</span></div>
-            <table class="table"><tbody>
-              <tr><td><span class="who"><i style="background:#16A34A">+</i>Entrée · Khady Ba</span></td><td>01/11</td><td>Finance</td></tr>
-              <tr><td><span class="who"><i style="background:#EA580C">↻</i>Promotion · Omar Sy</span></td><td>15/11</td><td>Chef d'équipe</td></tr>
-              <tr><td><span class="who"><i style="background:#DC2626">−</i>Sortie · Paul Mendy</span></td><td>30/11</td><td>Solde calculé</td></tr>
-            </tbody></table>
-          </div>
-        </div>
-      </div>
-      <div class="tab-panel" id="tp-4" role="tabpanel">
-        <div class="tp-copy">
-          <h3>Présence et suivi</h3>
-          <p>Absences, présences, calendrier et jours fériés : tout ce qui impacte la paie est suivi en temps réel.</p>
-          <ul class="checks"><li>Absences et congés</li><li>Calendrier partagé</li><li>Jours fériés</li><li>Suivi en temps réel</li></ul>
-          <div class="spacer"></div>
-          <a class="btn btn-dark" href="demo.html">Voir en démo</a>
-        </div>
-        <div class="tp-visual">
-          <div class="mock">
-            <div class="mock-head"><b>Novembre</b><span class="badge">97 % de présence</span></div>
-            <div class="cal">
-              <span class="h">L</span><span class="h">M</span><span class="h">M</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span>
-              <span>3</span><span>4</span><span class="ab">5</span><span>6</span><span>7</span><span>8</span><span>9</span>
-              <span>10</span><span>11</span><span>12</span><span>13</span><span class="fe">14</span><span>15</span><span>16</span>
-              <span>17</span><span class="ab">18</span><span class="ab">19</span><span>20</span><span>21</span><span>22</span><span>23</span>
-              <span>24</span><span>25</span><span>26</span><span class="to">27</span><span>28</span><span>29</span><span>30</span>
-            </div>
-          </div>
-          <div class="mock" style="display:flex;gap:16px;font-size:13px"><span><b style="color:var(--orange)">■</b> Absence</span><span><b style="color:var(--petrol)">■</b> Jour férié</span><span><b style="color:var(--sun)">■</b> Aujourd'hui</span></div>
-        </div>
+    <div class="logos-row" aria-label="Ils nous font confiance">
+      <p>Ils nous font confiance</p>
+      <div class="list">
+        <img src="assets/img/client-bic.png" alt="Bic">
+        <img src="assets/img/client-yango.png" alt="Yango">
+        <img src="assets/img/client-aldelia.png" alt="Aldelia">
+        <span class="word">EXCO</span>
+        <img src="assets/img/client-yassir.png" alt="Yassir">
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= POURQUOI YROS ================= -->
-<section class="sec why">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="eyebrow">Pourquoi choisir Yros ?</span><h2>La paie fiable, conçue par des experts</h2></div>
-      <p>Découvrez comment Yros révolutionne la gestion de la paie avec des fonctionnalités innovantes adaptées à vos besoins.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-card reveal"><span class="num">01</span><h3>Temps</h3><p>Dites adieu aux tâches manuelles : générez automatiquement vos bulletins et vos déclarations.</p><span class="tag">Bulletins en un clic</span></div>
-      <div class="why-card feat reveal"><span class="num">02</span><h3>Contrôle</h3><p>Vos informations de paie à portée de main, en temps réel, depuis n'importe où.</p><span class="tag">Tableau de bord en direct</span></div>
-      <div class="why-card reveal"><span class="num">03</span><h3>Fiabilité</h3><p>Adaptation aux dernières réglementations en vigueur, pays par pays.</p><span class="tag">Mises à jour légales</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONFORMITÉ ================= -->
+<!-- Bénéfices -->
 <section class="sec">
   <div class="wrap">
-    <div class="comply reveal">
-      <div class="comply-copy">
-        <span class="eyebrow">Conformité continue</span>
-        <h2 class="h2" style="margin-top:14px">Votre paie à jour, votre entreprise en règle</h2>
-        <p>Notre solution de paie automatise et formalise l'ensemble de vos processus, vous assurant une conformité continue avec les obligations légales et fiscales.</p>
-        <div class="org-list"><span>IPRES</span><span>Caisse de sécurité sociale</span><span>Impôts</span><span>Conventions collectives</span></div>
-        <a class="btn btn-primary" href="demo.html">Commencer maintenant <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+    <div class="head">
+      <h2 class="h2">Simplifiez votre paie, restez conforme et <span class="accent">gagnez du temps</span></h2>
+      <p class="lede">Que vous soyez une PME, un cabinet comptable ou un DRH, Yros s'adapte à votre organisation et à la législation de votre pays.</p>
+    </div>
+    <div class="benefits">
+      <div class="benefit"><span class="ic"><i data-i="calc"></i></span><h3>Calcul automatique</h3><p>Salaires, primes, sursalaires et congés calculés avec précision, selon votre convention collective.</p></div>
+      <div class="benefit"><span class="ic"><i data-i="shield"></i></span><h3>Déclarations et impôts</h3><p>Déclarations sociales et fiscales préparées automatiquement, toujours à jour des obligations légales.</p></div>
+      <div class="benefit"><span class="ic"><i data-i="users"></i></span><h3>Mouvements du personnel</h3><p>Entrées, sorties, promotions et absences suivies dans une interface claire, sans ressaisie.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Produit -->
+<section class="sec sand" id="fonctionnalites">
+  <div class="wrap product" data-tabs>
+    <div class="product-copy">
+      <h2 class="h2">Toutes vos fonctionnalités paie, au même endroit</h2>
+      <p class="lede">Une plateforme complète pour gérer chaque étape de votre paie avec simplicité et efficacité.</p>
+      <div class="tabs-v" role="tablist" aria-label="Fonctionnalités">
+        <button class="tab-v" role="tab" aria-selected="true" aria-controls="p1"><i data-i="file"></i><span class="t"><b>Bulletin de salaire</b><span><em>Générez, archivez et exportez tous vos bulletins en PDF ou Excel, en quelques clics.</em></span></span></button>
+        <button class="tab-v" role="tab" aria-selected="false" aria-controls="p2"><i data-i="coins"></i><span class="t"><b>Éléments de rémunération</b><span><em>Primes, sursalaires, heures supplémentaires et congés payés calculés selon les conventions collectives.</em></span></span></button>
+        <button class="tab-v" role="tab" aria-selected="false" aria-controls="p3"><i data-i="users"></i><span class="t"><b>Gestion des collaborateurs</b><span><em>Fiches salariés, entrées, sorties et changements de poste, avec un historique complet.</em></span></span></button>
+        <button class="tab-v" role="tab" aria-selected="false" aria-controls="p4"><i data-i="calendar"></i><span class="t"><b>Présence et suivi</b><span><em>Absences, calendrier et jours fériés : tout ce qui impacte la paie, suivi en temps réel.</em></span></span></button>
       </div>
-      <div class="comply-photo">
-        <img data-photo src="assets/img/photo-rh-femme.jpg" alt="Responsable RH souriante à son bureau" loading="lazy">
-        <div class="float-chip"><small>Législation <span data-country-name>Sénégal</span></small><b>À jour ✓</b></div>
+    </div>
+    <div class="screen">
+      <img class="bg" src="assets/img/photo-femme-laptop.jpg" alt="" loading="lazy">
+      <div class="app">
+        <div class="app-pane active" id="p1" role="tabpanel">
+          <div class="app-bar"><b>Bulletins · Novembre</b><small>124 générés</small></div>
+          <table class="rows"><tbody>
+            <tr><td><span class="who"><i>AD</i>Awa Diallo</span></td><td>Comptable</td><td>540 200 F</td></tr>
+            <tr><td><span class="who"><i style="background:#EA580C">MN</i>Moussa Ndiaye</span></td><td>Commercial</td><td>412 750 F</td></tr>
+            <tr><td><span class="who"><i style="background:#A16207">FS</i>Fatou Sarr</span></td><td>RH</td><td>628 900 F</td></tr>
+            <tr><td><span class="who"><i style="background:#0E7490">IK</i>Ibrahima Kane</span></td><td>Logistique</td><td>356 300 F</td></tr>
+          </tbody></table>
+        </div>
+        <div class="app-pane" id="p2" role="tabpanel">
+          <div class="app-bar"><b>Rubriques de paie</b><small>Mise à jour légale</small></div>
+          <table class="rows"><tbody>
+            <tr><td>Salaire de base</td><td>Catégorie 5</td><td>650 000 F</td></tr>
+            <tr><td>Sursalaire</td><td>Mensuel</td><td>50 000 F</td></tr>
+            <tr><td>Heures supplémentaires</td><td>8 h</td><td>31 250 F</td></tr>
+            <tr><td>Prime de transport</td><td>Fixe</td><td>26 000 F</td></tr>
+          </tbody></table>
+        </div>
+        <div class="app-pane" id="p3" role="tabpanel">
+          <div class="app-bar"><b>Mouvements du mois</b><small>3 nouveaux</small></div>
+          <table class="rows"><tbody>
+            <tr><td>Khady Ba</td><td><span class="tag ok">Entrée</span></td><td>01/11</td></tr>
+            <tr><td>Omar Sy</td><td><span class="tag warn">Promotion</span></td><td>15/11</td></tr>
+            <tr><td>Paul Mendy</td><td><span class="tag out">Sortie</span></td><td>30/11</td></tr>
+            <tr><td>Aminata Fall</td><td><span class="tag">Congé</span></td><td>18/11</td></tr>
+          </tbody></table>
+        </div>
+        <div class="app-pane" id="p4" role="tabpanel">
+          <div class="app-bar"><b>Novembre</b><small>97 % de présence</small></div>
+          <div class="cal">
+            <span class="h">L</span><span class="h">M</span><span class="h">M</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span>
+            <span>3</span><span>4</span><span class="ab">5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+            <span>10</span><span>11</span><span>12</span><span>13</span><span class="fe">14</span><span>15</span><span>16</span>
+            <span>17</span><span class="ab">18</span><span class="ab">19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+            <span>24</span><span>25</span><span>26</span><span class="to">27</span><span>28</span><span>29</span><span>30</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= ONBOARDING ================= -->
-<section class="sec" style="padding-top:20px" id="onboarding">
+<!-- Conformité -->
+<section class="sec">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="eyebrow">Processus d'onboarding</span><h2>Lancez-vous en toute confiance</h2></div>
-      <p>La paie, c'est notre affaire ! Vous, concentrez-vous sur l'essentiel.</p>
-    </div>
-    <div class="onb" data-onboarding>
-      <div class="onb-steps" role="tablist">
-        <button class="onb-step" role="tab" data-view='{"t":"Création de votre compte","p":"Renseignez les informations demandées, et c&#39;est parti !","cards":[["Votre entreprise","Raison sociale, NINEA, convention collective"],["Vos collaborateurs","Import Excel ou saisie guidée"]]}'><i>1</i><div><b>Création de votre compte</b><span>Renseignez les informations demandées, et c'est parti !</span></div></button>
-        <button class="onb-step" role="tab" data-view='{"t":"Prise en main guidée","p":"Des tutoriels vidéo courts vous montrent chaque étape, à votre rythme.","cards":[["Tutoriels vidéo","Accessibles depuis votre espace"],["Paramétrage","Rubriques de paie préconfigurées"]]}'><i>2</i><div><b>Prise en main guidée</b><span>Des tutoriels vidéo pour prendre l'outil en main rapidement.</span></div></button>
-        <button class="onb-step" role="tab" data-view='{"t":"Votre première paie","p":"Clôturez votre première paie à la date de votre choix : préparation, validation, déclaration.","cards":[["Préparation","Variables du mois"],["Validation","Contrôle des bulletins"],["Déclaration","Organismes sociaux et impôts"]]}'><i>3</i><div><b>Votre première paie</b><span>Clôturez votre première paie à la date que vous choisissez.</span></div></button>
-        <button class="onb-step" role="tab" data-view='{"t":"Accompagnement continu","p":"Notre équipe d&#39;experts reste à vos côtés : support réactif et mises à jour réglementaires.","cards":[["Support premium","Par email et téléphone"],["Veille légale","Mises à jour automatiques"]]}'><i>4</i><div><b>Accompagnement continu</b><span>Un support réactif et des mises à jour légales automatiques.</span></div></button>
+    <div class="feature-split">
+      <div class="copy">
+        <h2 class="h2">Votre paie à jour, votre entreprise en règle</h2>
+        <p class="lede">Yros automatise et formalise l'ensemble de vos processus de paie, pour une conformité continue avec les obligations légales et fiscales.</p>
+        <ul class="ticks">
+          <li><i data-i="check"></i><span><b>Temps.</b> Bulletins et déclarations générés automatiquement.</span></li>
+          <li><i data-i="check"></i><span><b>Contrôle.</b> Vos données de paie en temps réel, depuis n'importe où.</span></li>
+          <li><i data-i="check"></i><span><b>Fiabilité.</b> Adapté aux dernières réglementations, pays par pays.</span></li>
+        </ul>
+        <a class="btn btn-primary" href="demo.html">Commencer maintenant <i data-i="arrow"></i></a>
       </div>
-      <div class="onb-view">
-        <div class="onb-progress"><span style="width:25%"></span></div>
-        <div class="onb-count">Étape 1 sur 4</div>
-        <h3>Création de votre compte</h3>
-        <p>Renseignez les informations demandées, et c'est parti !</p>
-        <div class="onb-art"></div>
-        <div class="onb-nav"><button class="btn btn-ghost" type="button" data-prev>← Précédent</button><button class="btn btn-dark" type="button" data-next>Suivant →</button></div>
-      </div>
+      <div class="photo"><img data-photo src="assets/img/photo-femme-visio.jpg" alt="Responsable paie en réunion vidéo" loading="lazy"></div>
     </div>
   </div>
 </section>
 
-<!-- ================= SIMULATEUR ================= -->
-<section class="sec" style="padding-top:0">
+<!-- Onboarding -->
+<section class="sec" id="onboarding" style="padding-top:24px">
   <div class="wrap">
-    <div class="sim reveal">
-      <div>
-        <span class="eyebrow" style="color:#fff">Gratuit et sans inscription</span>
-        <h2 class="h2" style="margin-top:14px">Simulez un salaire en quelques clics</h2>
-        <p>Le simulateur Yros applique les règles de calcul des charges salariales et patronales en vigueur : convention collective, catégorie, situation familiale, statut cadre, prime de transport.</p>
-        <a class="btn btn-light" href="https://yros.io/simulateur" target="_blank" rel="noopener">Testez le simulateur <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
-      </div>
-      <div class="sim-card" aria-hidden="true">
-        <label>Convention collective</label><div class="sim-field">Commerce <span>▾</span></div>
-        <label>Type de calcul</label><div class="sim-toggle"><span class="on">Salaire net</span><span>Sursalaire</span></div>
-        <label>Salaire brut</label><div class="sim-field">750 000 <span>FCFA</span></div>
-        <div class="ps-net" style="margin-top:4px"><span>Législation <span data-country-name>Sénégal</span></span><b>Calculer →</b></div>
-      </div>
+    <div class="head">
+      <h2 class="h2">Lancez-vous en toute confiance</h2>
+      <p class="lede">La paie, c'est notre affaire. Vous, concentrez-vous sur l'essentiel : on vous accompagne jusqu'à votre première clôture.</p>
+    </div>
+    <div class="timeline" data-timeline>
+      <span class="bar" aria-hidden="true"></span>
+      <div class="step"><span class="n">1</span><h3>Création du compte</h3><p>Renseignez les informations de votre entreprise, et c'est parti.</p></div>
+      <div class="step"><span class="n">2</span><h3>Prise en main guidée</h3><p>Des tutoriels vidéo courts pour maîtriser l'outil à votre rythme.</p></div>
+      <div class="step"><span class="n">3</span><h3>Votre première paie</h3><p>Préparation, validation, déclaration, à la date de votre choix.</p></div>
+      <div class="step"><span class="n">4</span><h3>Accompagnement continu</h3><p>Un support réactif et des mises à jour légales automatiques.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ================= TARIFS ================= -->
-<section class="sec" id="tarifs" style="padding-top:20px">
-  <div class="wrap center">
-    <span class="eyebrow">Choisissez le plan adapté pour vous</span>
-    <h2 class="h2 reveal">Une offre pour chaque organisation</h2>
-    <p class="sec-sub">Optez pour la solution qui correspond le mieux à vos besoins et à votre budget. Nos tarifs sont établis sur devis, après une courte démo.</p>
+<!-- Simulateur -->
+<section class="sim sec-tight">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">Simulez un salaire en quelques clics</h2>
+      <p class="lede">Gratuit et sans inscription. Le simulateur applique les règles de calcul des charges salariales et patronales en vigueur : convention, catégorie, situation familiale, prime de transport.</p>
+      <div class="cta-row"><a class="btn btn-white" href="https://yros.io/simulateur" target="_blank" rel="noopener">Testez le simulateur <i data-i="arrow"></i></a></div>
+    </div>
+    <div class="sim-form" aria-hidden="true">
+      <div class="row"><span>Législation</span><b data-country-name>Sénégal</b></div>
+      <div class="row"><span>Convention collective</span><b>Commerce</b></div>
+      <div class="row"><span>Salaire brut</span><b class="num">750 000 FCFA</b></div>
+      <div class="row"><span>Situation familiale</span><b>Marié(e), 2 enfants</b></div>
+      <div class="total"><span>Salaire net estimé</span><b class="num">642 310 F</b></div>
+    </div>
   </div>
-  <div class="wrap" style="margin-top:48px">
+</section>
+
+<!-- Tarifs -->
+<section class="sec" id="tarifs">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2">Une offre pour chaque organisation</h2>
+      <p class="lede">Nos tarifs sont établis sur devis, après une courte démo, selon votre effectif et vos besoins.</p>
+    </div>
     <div class="plans">
-      <div class="plan reveal"><h3>PME</h3><p class="for">Pour structurer vos processus RH et paie.</p><p class="price">Sur devis</p><ul><li>Bulletins et déclarations</li><li>Gestion des collaborateurs</li><li>Présence et absences</li><li>Support par email</li></ul><a class="btn btn-ghost" href="demo.html">Demander un devis</a></div>
-      <div class="plan pop reveal"><span class="ribbon">Le plus demandé</span><h3>Cabinets comptables</h3><p class="for">Pour gérer la paie de vos clients depuis un seul espace.</p><p class="price">Sur devis</p><ul><li>Multi-sociétés</li><li>Clôtures en série</li><li>Exports pour vos clients</li><li>Accompagnement dédié</li></ul><a class="btn btn-primary" href="demo.html">Planifier une démo</a></div>
-      <div class="plan reveal"><h3>Grands comptes</h3><p class="for">Pour les grandes entreprises, organismes publics et ONG.</p><p class="price">Sur mesure</p><ul><li>Plusieurs centaines de salariés</li><li>Paramétrage avancé</li><li>Formation des équipes</li><li>Support premium</li></ul><a class="btn btn-ghost" href="contact.html">Contactez-nous</a></div>
+      <div class="plan"><h3>PME</h3><p class="for">Pour structurer vos processus RH et paie.</p><p class="price">Sur devis</p><ul><li><i data-i="check"></i>Bulletins et déclarations</li><li><i data-i="check"></i>Gestion des collaborateurs</li><li><i data-i="check"></i>Présence et absences</li><li><i data-i="check"></i>Support par email</li></ul><a class="btn btn-line" href="demo.html">Demander un devis</a></div>
+      <div class="plan pop"><span class="badge">Le plus demandé</span><h3>Cabinets comptables</h3><p class="for">Pour gérer la paie de vos clients depuis un seul espace.</p><p class="price">Sur devis</p><ul><li><i data-i="check"></i>Multi-sociétés</li><li><i data-i="check"></i>Clôtures en série</li><li><i data-i="check"></i>Exports pour vos clients</li><li><i data-i="check"></i>Accompagnement dédié</li></ul><a class="btn btn-primary" href="demo.html">Planifier une démo</a></div>
+      <div class="plan"><h3>Grands comptes</h3><p class="for">Grandes entreprises, organismes publics et ONG.</p><p class="price">Sur mesure</p><ul><li><i data-i="check"></i>Plusieurs centaines de salariés</li><li><i data-i="check"></i>Paramétrage avancé</li><li><i data-i="check"></i>Formation des équipes</li><li><i data-i="check"></i>Support premium</li></ul><a class="btn btn-line" href="contact.html">Contactez-nous</a></div>
     </div>
   </div>
 </section>
 
-<!-- ================= FAQ ================= -->
-<section class="sec" style="padding-top:20px">
+<!-- FAQ -->
+<section class="sec sand">
   <div class="wrap faq">
-    <div class="reveal">
-      <span class="eyebrow">Questions fréquentes</span>
+    <div>
       <h2 class="h2">Vous vous posez des questions ?</h2>
-      <p style="color:var(--muted);margin-top:16px">Notre équipe vous répond au <a href="tel:+221338691300" style="color:var(--orange);font-weight:600">+221 33 869 13 00</a> ou à <a href="mailto:contact@yros.io" style="color:var(--orange);font-weight:600">contact@yros.io</a>.</p>
+      <p class="lede" style="margin-top:20px">Notre équipe vous répond au <a class="link-arrow" href="tel:+221338691300">+221 33 869 13 00</a> ou à <a class="link-arrow" href="mailto:contact@yros.io">contact@yros.io</a>.</p>
     </div>
     <div class="faq-list">
-      <div class="faq-item open"><button aria-expanded="true">Dans quels pays Yros est-il disponible ?<span class="pm">+</span></button><div class="faq-body"><div><p>Yros est disponible au Sénégal et en Côte d'Ivoire. Le Niger et le Cameroun sont en cours de développement.</p></div></div></div>
-      <div class="faq-item"><button aria-expanded="false">Les mises à jour légales sont-elles automatiques ?<span class="pm">+</span></button><div class="faq-body"><div><p>Oui. Les barèmes et les règles de cotisation sont mis à jour automatiquement pour que vos bulletins et vos déclarations restent conformes.</p></div></div></div>
-      <div class="faq-item"><button aria-expanded="false">Yros convient-il aux cabinets comptables ?<span class="pm">+</span></button><div class="faq-body"><div><p>Yros a été conçu dans un cabinet d'expertise comptable. Il permet de gérer la paie de plusieurs clients depuis un seul espace.</p></div></div></div>
-      <div class="faq-item"><button aria-expanded="false">Comment démarrer ?<span class="pm">+</span></button><div class="faq-body"><div><p>Demandez une démo : notre équipe vous présente la solution, crée votre compte et vous accompagne jusqu'à la clôture de votre première paie.</p></div></div></div>
+      <div class="faq-item open"><button aria-expanded="true">Dans quels pays Yros est-il disponible ?<i data-i="plus"></i></button><div class="faq-body"><div><p>Yros est disponible au Sénégal et en Côte d'Ivoire. Le Niger et le Cameroun sont en cours de développement.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">Les mises à jour légales sont-elles automatiques ?<i data-i="plus"></i></button><div class="faq-body"><div><p>Oui. Les barèmes et les règles de cotisation sont mis à jour automatiquement pour que vos bulletins et vos déclarations restent conformes.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">Yros convient-il aux cabinets comptables ?<i data-i="plus"></i></button><div class="faq-body"><div><p>Yros a été conçu dans un cabinet d'expertise comptable. Il permet de gérer la paie de plusieurs clients depuis un seul espace.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">Comment démarrer ?<i data-i="plus"></i></button><div class="faq-body"><div><p>Demandez une démo : notre équipe vous présente la solution, crée votre compte et vous accompagne jusqu'à la clôture de votre première paie.</p></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- ================= CTA FINAL ================= -->
-<section class="wrap">
-  <div class="cta-final reveal">
-    <span class="eyebrow" style="color:var(--sun-300)">Prêt à transformer votre gestion de paie ?</span>
-    <h2 class="h2">La paie, c'est notre affaire.</h2>
-    <p>Rejoignez des centaines d'entreprises qui ont déjà simplifié leur processus de paie avec Yros. Commencez dès aujourd'hui et découvrez la différence.</p>
-    <div class="hero-cta"><a class="btn btn-primary" href="demo.html">Planifier une démo</a><a class="btn btn-light" href="contact.html">Contactez-nous</a></div>
+<!-- CTA final -->
+<section class="final on-dark">
+  <div class="wrap">
+    <div class="copy">
+      <h2 class="h2">La paie, c'est notre affaire.</h2>
+      <p class="lede">Rejoignez les centaines d'entreprises qui ont déjà simplifié leur paie avec Yros.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="demo.html">Planifier une démo <i data-i="arrow"></i></a><a class="btn btn-line" href="contact.html">Contactez-nous</a></div>
+    </div>
+    <div class="visual" aria-hidden="true"><div class="shape"></div><img src="assets/img/detoure-femme.png" alt=""></div>
   </div>
 </section>
 </main>
