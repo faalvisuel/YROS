@@ -1,7 +1,5 @@
-photo-rh-femme.jpg https://downloadscdn6.magnific.com/1157/48/47761.jpg?filename=smiling-young-african-american-businesswoman-working-office-business-concept.jpg&token=exp=1796126270~hmac=1de038f8be30fcfa512cdbbb1c127d2a
-photo-homme-telephone.jpg https://downloadscdn6.magnific.com/1303/3/2158.jpg?filename=phone-per-happy-african-businessman.jpg&token=exp=1796126271~hmac=7f85caa4decca8d8017619839d1dc3c3
-photo-femme-laptop.jpg https://downloadscdn6.magnific.com/657921/2/1727.jpg?filename=young-african-american-businesswoman-working-remotely-from-home-using-laptop-enjoying-cup-coffee-smiling.jpg&token=exp=1796126275~hmac=0886302f81c23071490d530487628b99
-photo-equipe.jpg https://downloadscdn6.magnific.com/482257/50/49375.jpg?filename=colleagues-team-working-company-paperwork-doig-teamwork-analyze-documents-online-research-information-planning-corporate-presentation-with-data-charts-job-collaboration.jpg&token=exp=1796126276~hmac=800bdd45bc9ef55301fc8f2d2dcf08df
-photo-femme-visio.jpg https://downloadscdn6.magnific.com/637285/13/12947.jpg?filename=happy-black-businesswoman-using-laptop-making-video-call-office.jpg&token=exp=1796126277~hmac=fc359dfcf94ad93ebea1395bb8660c90
-detoure-homme.png https://pikaso.cdnpk.net/private/production/6220659289/render.png?token=exp=1796515200~hmac=10157abddf9339f4a0228616abb6e6907b338a7b4e824b716445f1c3f6f0ae33
-detoure-femme.png https://pikaso.cdnpk.net/private/production/6220659776/render.png?token=exp=1796515200~hmac=644e05b3bbfd905c7544f9812ca8bb55fd186648d4a349387b40b0876cc8dec3
+logo-yros.png https://yros.io/static/media/logo1.b90e50380a7f516a8e87.png
+client-bic.png https://yros.io/static/media/bic.3d17d665a346bc54e63b.png
+client-yango.png https://yros.io/static/media/Yango.71d10d3ed99e8cf1b0b2.png
+client-aldelia.png https://yros.io/static/media/Aldelia.8f0eb9102d74708b1845.png
+client-yassir.png https://yros.io/static/media/Logo_Yassir.aba28f69665a9fe09f0c.png

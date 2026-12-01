@@ -20,7 +20,7 @@
   };
   window.YROS_LINKS = LINKS;
 
-  const LOGO = "https://yros.io/static/media/logo1.b90e50380a7f516a8e87.png";
+  const LOGO = "assets/img/logo-yros.png";
 
   const I = {
     arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>',

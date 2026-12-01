@@ -19,7 +19,7 @@ jobs:
             [ -z "$name" ] && continue
             curl -fsSL "$url" -o "/tmp/$name.src" || { echo "échec $name"; continue; }
             case "$name" in
-              *.png) convert "/tmp/$name.src" -resize '1400x1400>' -strip "assets/img/$name" ;;
+              *.png) convert "/tmp/$name.src" -resize '1400x1400>' -strip -trim +repage "assets/img/$name" ;;
               *) convert "/tmp/$name.src" -resize '1800x1800>' -strip -quality 80 -interlace Plane "assets/img/$name" ;;
             esac
             ls -la "assets/img/$name"
